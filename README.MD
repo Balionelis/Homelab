@@ -40,8 +40,6 @@ Handles my home automation, DNS filtering, and lightweight services.
 
 | VM Name | Type | OS | Purpose |
 |---------|------|----|---------| 
-| **Code Server** | LXC | Linux | Remote development environment |
-| **GitLab** | LXC | Linux | Git repository management and CI/CD |
 | **Docker Host** | VM | Debian | Container orchestration |
 | **TrueNAS** | VM | TrueNAS | Network-attached storage (2x 2TB WD Red, 4TB total) |
 | **PufferPanel** | VM | Debian | Game server management |
@@ -54,6 +52,7 @@ Handles my home automation, DNS filtering, and lightweight services.
 - **Jellyfin** - Media server
 - **Jellyseerr** - Media request management
 - **Jellystat** - Jellyfin analytics
+- **Seerr** - Media requests
 - **Sonarr** - TV show manager
 - **Radarr** - Movie manager
 - **Lidarr** - Music manager
@@ -62,9 +61,7 @@ Handles my home automation, DNS filtering, and lightweight services.
 - **qBittorrent** - Torrent client (via VPN)
 - **Tdarr** - Media transcoding
 
-#### Development & Productivity
-- **Code Server** - Browser-based VS Code
-- **GitLab** (LXC) - Git repositories with CI/CD
+#### Productivity
 - **Zipline** - Screenshot and file sharing
 - **Portainer** - Container management GUI
 
@@ -85,12 +82,12 @@ Handles my home automation, DNS filtering, and lightweight services.
 
 #### Home Automation
 - **Home Assistant** - Smart home automation
+- **Navidrome** - Music streaming
 - **AdGuard Home** - Network-wide ad blocking and DNS
 
 ## Statistics
 
-- **Total VMs/LXC:** 5
+- **Total VMs/LXC:** 3
 - **Total Docker Containers:** 27 (23 on Docker Host + 4 on Zeus)
 - **Storage Capacity:** 5TB = 4TB (TrueNAS) + 1TB (DockerVM)
-- **Services Running:** 30+
 - **Platforms:** Proxmox VE, RHEL 9.6, Debian
